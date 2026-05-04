@@ -1,0 +1,13 @@
+{
+  "name": "AI Voice Business Assistant",
+  "description": "A comprehensive SaaS platform enabling businesses to deploy AI-powered voice assistants for customer queries, bookings, and automated CRM tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Voice Interaction",
+    "Customer CRM",
+    "Automated Lead Scoring",
+    "Business Process Automation"
+  ]
+}
